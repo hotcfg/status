@@ -10,11 +10,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.64%",
     "uptimeYear": "99.64%",
-    "time": 1484,
-    "timeDay": 468,
-    "timeWeek": 514,
-    "timeMonth": 1484,
-    "timeYear": 1484,
+    "time": 1462,
+    "timeDay": 624,
+    "timeWeek": 546,
+    "timeMonth": 1462,
+    "timeYear": 1462,
     "dailyMinutesDown": {
       "2026-11-19": 152
     }
@@ -25,16 +25,16 @@
     "icon": "https://hotcfg.run/favicon.svg",
     "slug": "api",
     "status": "up",
-    "uptime": "99.64%",
+    "uptime": "99.65%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.64%",
-    "uptimeYear": "99.64%",
-    "time": 1113,
-    "timeDay": 583,
-    "timeWeek": 425,
-    "timeMonth": 1113,
-    "timeYear": 1113,
+    "uptimeMonth": "99.65%",
+    "uptimeYear": "99.65%",
+    "time": 1097,
+    "timeDay": 508,
+    "timeWeek": 448,
+    "timeMonth": 1097,
+    "timeYear": 1097,
     "dailyMinutesDown": {
       "2026-11-19": 150
     }
